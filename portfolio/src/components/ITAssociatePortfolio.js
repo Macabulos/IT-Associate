@@ -242,10 +242,6 @@ const ITAssociatePortfolio = () => {
                 <h3>{project.title}</h3>
                 <p>{project.description}</p>
                 <p className="project-tech">Built with {project.tech.join(', ')}</p>
-                <div className="project-links">
-                  <a href={project.githubLink} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} on GitHub`}>GitHub</a>
-                  <a href={project.liveLink} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} live demo`}>Live demo</a>
-                </div>
               </article>
             ))}
           </div>
@@ -276,7 +272,7 @@ const ITAssociatePortfolio = () => {
               <p>Have a project in mind or just want to say hi? I'd love to hear from you.</p>
               <ul className="contact-details">
                 <li><a href="mailto:johnlestermacabulos@gmail.com">johnlestermacabulos@gmail.com</a></li>
-                <li>+63 (555) 123-4567</li>
+                <li><a href="tel:+639462565130">+63 946 256 5130</a></li>
                 <li>www.johnmacabulos.dev</li>
               </ul>
             </div>
@@ -364,29 +360,21 @@ const projectsData = [
   {
     title: 'Cloud Migration Project',
     description: 'Successfully migrated on-premise infrastructure to AWS cloud, reducing costs by 30% and improving scalability.',
-    githubLink: 'https://github.com/Macabulos/cloud-migration',
-    liveLink: 'https://demo1.example.com',
     tech: ['AWS', 'Docker', 'Terraform']
   },
   {
     title: 'Network Security Overhaul',
     description: 'Implemented comprehensive security measures including firewalls, IDS/IPS, and VPN solutions for enterprise network.',
-    githubLink: 'https://github.com/Macabulos/network-security',
-    liveLink: 'https://demo2.example.com',
     tech: ['Cisco', 'Fortinet', 'Wireshark']
   },
   {
     title: 'Help Desk Automation',
     description: 'Developed automated ticketing system with AI-powered solutions, reducing response time by 60%.',
-    githubLink: 'https://github.com/Macabulos/helpdesk-auto',
-    liveLink: 'https://demo3.example.com',
     tech: ['Python', 'Django', 'React']
   },
   {
     title: 'IT Asset Management',
     description: 'Created comprehensive asset tracking system with real-time monitoring and reporting capabilities.',
-    githubLink: 'https://github.com/Macabulos/it-asset-mgmt',
-    liveLink: 'https://demo4.example.com',
     tech: ['PHP', 'MySQL', 'JavaScript']
   }
 ];
