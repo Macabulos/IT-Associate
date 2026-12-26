@@ -59,7 +59,7 @@ h3 {
   align-items: center;
   gap: 0.5rem;
   padding: 0.5rem max(1.25rem, calc((100% - 70rem) / 2));
-  background: var(--yellow);
+  background: var(--accent);
   color: var(--denim);
 }
 
@@ -91,7 +91,7 @@ h3 {
 
 /* Hero */
 .hero {
-  background: var(--yellow);
+  background: var(--accent);
   color: var(--denim);
 }
 
@@ -144,7 +144,7 @@ h3 {
   margin-top: 1.5rem;
 }
 
-/* The filter blows the grey studio backdrop out to white so multiply drops it into the yellow. */
+/* The filter blows the grey studio backdrop out to white so multiply drops it into the background colour. */
 .hero-photo {
   display: block;
   width: 100%;
@@ -216,7 +216,7 @@ h3 {
 }
 
 .dark-mode .skill-bar div {
-  background: var(--yellow);
+  background: var(--accent);
 }
 
 .projects {
@@ -320,8 +320,8 @@ h3 {
 
 .contact-form .btn {
   justify-self: start;
-  border-color: var(--yellow);
-  background: var(--yellow);
+  border-color: var(--accent);
+  background: var(--accent);
   color: var(--denim);
 }
 
@@ -342,7 +342,7 @@ footer {
   height: 3.5rem;
   border: 2px solid var(--denim);
   border-radius: 50%;
-  background: var(--yellow);
+  background: var(--accent);
   color: var(--denim);
   font-size: 1.3rem;
   cursor: pointer;
@@ -365,7 +365,7 @@ footer {
 
 .chatbot-window h2 {
   padding: 0.85rem 1rem;
-  background: var(--yellow);
+  background: var(--accent);
   color: var(--denim);
   font-size: 1.1rem;
 }
@@ -391,7 +391,7 @@ footer {
 
 .chat-message.user {
   align-self: flex-end;
-  background: var(--yellow);
+  background: var(--accent);
   color: var(--denim);
 }
 
@@ -468,7 +468,7 @@ footer {
     right: 0;
     display: block;
     padding: 0 0.5rem 1rem;
-    background: var(--yellow);
+    background: var(--accent);
   }
 
   .hero-inner,
