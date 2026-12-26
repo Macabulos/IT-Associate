@@ -1,6 +1,5 @@
 import React from 'react';
 import ITAssociatePortfolio from './components/ITAssociatePortfolio';
-import './App.css';
 
 function App() {
   return (
