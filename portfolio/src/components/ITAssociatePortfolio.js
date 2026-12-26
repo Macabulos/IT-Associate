@@ -7,7 +7,6 @@ import profileImage from './images/profile-cutout.png';
 // Import resume file
 import resumeFile from './Resume/Resume.pdf';
 // Import certification files (add your certification PDFs in the Certifications folder)
-import cssCert from '../Certifications/HTML_Essentials_certificate_johnlestermacabulos-gmail-com_1cc87cfe-6e13-4727-b6bb-d5c15ed06994.pdf';
 import htmlCert from '../Certifications/HTML_Essentials_certificate_johnlestermacabulos-gmail-com_1cc87cfe-6e13-4727-b6bb-d5c15ed06994.pdf';
 import ojtCert from '../Certifications/ojt.pdf';
 import epasCert from '../Certifications/NCII.pdf';
@@ -257,9 +256,11 @@ const ITAssociatePortfolio = () => {
                   <h3>{cert.title}</h3>
                   <p>{cert.description}</p>
                 </div>
-                <button className="btn btn-outline" onClick={() => setOpenDocument(cert)} aria-label={`View certificate: ${cert.title}`}>
-                  View certificate
-                </button>
+                {cert.file && (
+                  <button className="btn btn-outline" onClick={() => setOpenDocument(cert)} aria-label={`View certificate: ${cert.title}`}>
+                    View certificate
+                  </button>
+                )}
               </li>
             ))}
           </ul>
@@ -273,7 +274,6 @@ const ITAssociatePortfolio = () => {
               <ul className="contact-details">
                 <li><a href="mailto:johnlestermacabulos@gmail.com">johnlestermacabulos@gmail.com</a></li>
                 <li><a href="tel:+639462565130">+63 946 256 5130</a></li>
-                <li>www.johnmacabulos.dev</li>
               </ul>
             </div>
             <form className="contact-form" onSubmit={handleContactSubmit}>
@@ -390,8 +390,7 @@ const certificationsData = [
   {
     title: 'Computer Systems Servicing (CSS) NC II',
     description: 'National certification for computer systems servicing, demonstrating expertise in hardware installation, configuration, and maintenance.',
-    date: '2023',
-    file: cssCert
+    date: '2023'
   },
   {
     title: 'On-the-Job Training Completion',
