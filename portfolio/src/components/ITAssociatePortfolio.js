@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub, faLinkedin, faFacebook } from '@fortawesome/free-brands-svg-icons';
 import { faBars, faComments, faMoon, faPaperPlane, faSun, faTimes } from '@fortawesome/free-solid-svg-icons';
 import './ITAssociatePortfolio.css';
-import profileImage from './images/profile.png';
+import profileImage from './images/profile-cutout.png';
 // Import resume file
 import resumeFile from './Resume/Resume.pdf';
 // Import certification files (add your certification PDFs in the Certifications folder)
@@ -66,7 +66,7 @@ const ITAssociatePortfolio = () => {
       return "I'm your AI assistant here to help you learn more about John Lester Macabulos!";
     }
     else if (msg.includes('skills') || msg.includes('technologies')) {
-      return "John specializes in System Administration, Cloud Computing (AWS/Azure), Network Security, Database Management, Technical Support, and Scripting (Python/Bash). He's proficient with 90%+ in these areas! 💪";
+      return "John specializes in System Administration, Cloud Computing (AWS/Azure), Network Security, Database Management, Technical Support, and Scripting (Python/Bash). You can see his years of experience with each one in the Skills section! 💪";
     }
     else if (msg.includes('experience') || msg.includes('experience')) {
       return "John has over 1 year of experience as an IT Associate, working on various projects including cloud migration, network security, help desk automation, and IT asset management! 🚀";
@@ -223,13 +223,12 @@ const ITAssociatePortfolio = () => {
         </section>
 
         <section id="skills" className="section">
-          <h2>Technical skills</h2>
+          <h2>Technical skills and experience</h2>
           <ul className="skills">
             {skillsData.map(skill => (
               <li key={skill.name}>
                 <span>{skill.name}</span>
-                <span>{skill.level}%</span>
-                <div className="skill-bar"><div style={{ width: `${skill.level}%` }} /></div>
+                <span>{skill.years} {skill.years === 1 ? 'year' : 'years'}</span>
               </li>
             ))}
           </ul>
@@ -353,12 +352,12 @@ const ITAssociatePortfolio = () => {
 
 // Data arrays
 const skillsData = [
-  { name: 'System Administration', level: 90 },
-  { name: 'Cloud Computing (AWS/Azure)', level: 85 },
-  { name: 'Network Security', level: 80 },
-  { name: 'Database Management', level: 75 },
-  { name: 'Technical Support', level: 95 },
-  { name: 'Scripting (Python/Bash)', level: 70 }
+  { name: 'System Administration', years: 1 },
+  { name: 'Cloud Computing (AWS/Azure)', years: 1 },
+  { name: 'Network Security', years: 1 },
+  { name: 'Database Management', years: 1 },
+  { name: 'Technical Support', years: 1 },
+  { name: 'Scripting (Python/Bash)', years: 1 }
 ];
 
 const projectsData = [
